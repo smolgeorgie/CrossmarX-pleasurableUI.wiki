@@ -85,6 +85,49 @@ It might seem like a small thing, but these little details add up.  Consistent c
 ## CSS animation
 
 ```css
+.enter-name,
+.enter-description {
+    position: relative;
+    width: 100%;
+    background: #e6e6e6;
+}
+
+
+.enter-description {
+    margin: 2em auto;
+}
+
+
+.enter-name input {
+    color: black;
+    background: none;
+    padding: 0.625rem;
+    border: 2px solid #020104;
+    border-radius: var(--btn-radius);
+    width: 100%;
+    height: 5em;
+}
+
+
+.enter-description input {
+    color: black;
+    background: none;
+    padding: 0.625rem;
+    border: 2px solid #020104;
+    border-radius: var(--btn-radius);
+    width: 100%;
+    height: 9em;
+}
+
+
+
+
+.enter-name label {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translate(3rem, 2.325rem);
+    color: #030104;
     font-size: 23px;
     background-color: #e6e6e6;
     padding-inline: 0.25rem;
@@ -94,11 +137,29 @@ It might seem like a small thing, but these little details add up.  Consistent c
     transition: transform 250ms, background-color 250ms, border-color 250ms;
 }
 
+
+.enter-description label {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translate(3rem, 3.61rem);
+    color: #030104;
+    font-size: 23px;
+    background-color: #e6e6e6;
+    padding-inline: 0.25rem;
+    border: 2px solid transparent;
+    border-radius: var(--btn-radius);
+    pointer-events: none;
+    transition: transform 250ms, background-color 250ms, border-color 250ms;
+}
+
+
 .enter-name:focus-within label,
 :not(:has(placeholder-shown)) label {
     transform: translate(3rem);
     border-color: #030104;
 }
+
 
 .enter-description:focus-within label,
 :not(:has(placeholder-shown)) label {
@@ -106,11 +167,12 @@ It might seem like a small thing, but these little details add up.  Consistent c
     border-color: #030104;
 }
 
+
 .enter-name::placeholder,
 .enter-description::placeholder {
     color: transparent;
 }
 ```
-                </form>
+
 
 
