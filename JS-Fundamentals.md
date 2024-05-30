@@ -1,4 +1,4 @@
-# Lesson 1 
+# Introduction
 
 This is about knowing the basics, as defining a function and the use of `sum` and `multiply`
 
