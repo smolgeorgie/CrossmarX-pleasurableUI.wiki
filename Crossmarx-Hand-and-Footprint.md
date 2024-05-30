@@ -31,6 +31,10 @@ It might seem like a small thing, but these little details add up.  Consistent c
 
 ## Sketches
 
+This board is a living document of our project's heartbeat. It keeps us aligned, motivated, and on track. We’ve made significant progress, and with this level of organization and clarity, we’re well on our way to delivering something great that fits our client expectations. 
+
+We've been organizing our project with clear rules, roles, goals, and tasks outlined on the board. Our current focus for Planning Week 3 includes completing key routes, finalizing the dashboard, and creating stakeholder and 'Done' pages, all while leveraging our strengths and addressing our weaknesses. We're using the MoSCoW method to prioritize tasks and visual diagrams to track user flow and feature development, ensuring we stay aligned and on track for success.
+
 ![IMG_9378](https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/6ec24bb6-b002-42f0-ac54-a2efab1ecce1)
 
 
