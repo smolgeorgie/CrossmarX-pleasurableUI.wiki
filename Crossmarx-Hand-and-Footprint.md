@@ -20,9 +20,9 @@ To keep our project clean, consistent, and easy for everyone to understand, we'v
 
 By agreeing on a blueprint (our conventions), we can build a solid, organized structure that's easy for everyone to collaborate on.
 
-Here's the deal:  We all need to work together to keep things as uniform as possible.  This means using the same naming conventions for variables and functions, following the same indentation style, and keeping our comments clear and concise.
+We all need to work together to keep things as uniform as possible.  This means using the same naming conventions for variables and functions, following the same indentation style, and keeping our comments clear and concise.
 
-It might seem like a small thing, but these little details add up.  Consistent code is easier to read, debug, and maintain down the line.  Plus, it saves us all a ton of time in the long run by avoiding confusion.
+It might seem like a small thing, but these little details add up. Consistent code is easier to read, debug, and maintain down the line.  Plus, it saves us all a ton of time in the long run by avoiding confusion.
 
 ![IMG_9997](https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/ab538573-091d-43ee-add6-cced0bfa55cc)
 
