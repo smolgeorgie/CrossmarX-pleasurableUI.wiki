@@ -35,3 +35,30 @@ let discount = 0.1 * 100;
 
 ![ePpgspsys1](https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/914d718f-c697-4a2d-b0af-7003d9295671)
 
+# Lesson 1 String Length
+
+This code chapter is part of a JS Fundamentals course where you're learning how to define functions that take input, process it, and return a value. In this specific case, the function counts the number. 
+
+## String Length count
+
+The code defines a function called _getCharCount_ that takes a string as input and returns the number of characters in the string. For instance, if you call the function with the string "Sam", it should return 3 (because "Sam" has 3 characters). Example:
+
+Imagine you're working on a social media app and have a character limit for posts, say 250 characters. You'd want to display the remaining characters available to the user as they type. Here's how getCharCount can be used:
+
+```js
+function getCharCount(str) {
+  return str.length;
+}
+
+const maxCharacters = 250;
+let userInput = "";
+
+const charCountElement = document.getElementById("char-count");
+etc
+```
+
+![opera_mJB1SZCKT3](https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/888f032a-5a82-47d7-86c3-b19fc1985434)
+
+
+
+
