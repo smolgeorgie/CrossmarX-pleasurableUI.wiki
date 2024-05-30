@@ -1,5 +1,7 @@
 # Lesson 1 
 
+This is about knowing the basics, as defining a function and the use of `sum` and `multiply`
+
 ## Sum
 
 This code you wrote for your JS Fundamentals course defines a function named sum that should add two numbers.
@@ -17,7 +19,7 @@ console.log(sum); // Output: 30
 
 ## Multiply
 
-The code defines a function called multiply that should multiply two numbers. This is why we use a var to define the a and b, and the multiply it in the return.
+The code defines a function called `multiply` that should multiply two numbers. This is why we use a var to define the a and b, and the multiply it in the return.
 
 **It can help with:**
 
