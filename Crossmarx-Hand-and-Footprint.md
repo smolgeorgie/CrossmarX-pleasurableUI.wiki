@@ -14,7 +14,7 @@
 
 ![331497670-15360c96-e2ab-4fe0-9c83-ddccd919e39c](https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/f5715722-adf9-469b-bfb2-e043f6143bfa)
 
-Code conventions and Principles
+## Code conventions and Principles
 
 ![IMG_9997](https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/ab538573-091d-43ee-add6-cced0bfa55cc)
 
