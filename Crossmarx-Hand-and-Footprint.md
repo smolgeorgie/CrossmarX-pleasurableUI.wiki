@@ -178,5 +178,7 @@ It might seem like a small thing, but these little details add up.  Consistent c
 
 ## CSS animation
 
-https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/f9fb8a2e-d9ac-40cd-bbe3-3fe390078971
+https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/5328ff1f-e922-4e65-b8dc-74a28431ca4e
+
+
 
