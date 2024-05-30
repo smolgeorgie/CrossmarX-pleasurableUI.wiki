@@ -1,4 +1,13 @@
-# Planning sketches 
+# Definitions of Done
+
+[]  Je hebt je website samen ontworpen en gemaakt en de website is online gepubliceerd
+[]  Je hebt je proces bijgehouden van het iteratief (samen)werken in de Wiki
+[]  Je toont aan dat je in de bouw-, integratie- en testfase verschillende methoden en technieken hebt ingezet om samen te werken met code
+[]  Je hebt client-side scripting technieken gebruikt om een interface te ontwerpen en maken waar gebruikers blij van worden
+
+# Design
+
+## Sketches
 
 ![IMG_9378](https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/6ec24bb6-b002-42f0-ac54-a2efab1ecce1)
 
