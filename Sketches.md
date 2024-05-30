@@ -13,3 +13,8 @@
 
 
 ![IMG_9999](https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/c0f5c8f4-a06e-4755-ad06-596ec6f2aa57)
+
+
+# Page sketches
+
+![mspaint_DoAZV4uTVE](https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/59febcee-4034-40d8-8021-9920af0552ae)
