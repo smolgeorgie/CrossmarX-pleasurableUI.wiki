@@ -1,1 +1,15 @@
+# Planning sketches 
+
 ![IMG_9378](https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/6ec24bb6-b002-42f0-ac54-a2efab1ecce1)
+
+
+![IMG_9996](https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/74b69650-3dff-4d04-918a-e45f6ff59d1e)
+
+
+![IMG_9997](https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/45329500-b039-43bb-99ea-771a0ecc7316)
+
+
+![IMG_9998](https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/6024d419-e7fb-47c8-b264-7310d08dbea1)
+
+
+![IMG_9999](https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/c0f5c8f4-a06e-4755-ad06-596ec6f2aa57)
