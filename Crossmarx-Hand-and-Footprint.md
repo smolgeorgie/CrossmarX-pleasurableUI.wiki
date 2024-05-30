@@ -18,7 +18,7 @@
 
 To keep our project clean, consistent, and easy for everyone to understand, we've hammered out some guidelines.  Following these will make our codebase a lot smoother to navigate and work on together.
 
-Think of it like building a house.  If everyone throws up walls wherever they see fit, it's gonna be a mess!  By agreeing on a blueprint (our conventions), we can build a solid, organized structure that's easy for everyone to collaborate on.
+By agreeing on a blueprint (our conventions), we can build a solid, organized structure that's easy for everyone to collaborate on.
 
 Here's the deal:  We all need to work together to keep things as uniform as possible.  This means using the same naming conventions for variables and functions, following the same indentation style, and keeping our comments clear and concise.
 
@@ -63,6 +63,8 @@ We've been organizing our project with clear rules, roles, goals, and tasks outl
 
 ## HTML
 
+This form allows users to enter a name and a description, and then submit this information to the specified URL (/url) using the POST method.
+
 ```html
 
                 <form action="/url" method="POST">
@@ -87,6 +89,10 @@ We've been organizing our project with clear rules, roles, goals, and tasks outl
 ```
 
 ## CSS animation
+
+The CSS is designed to create an aesthetically pleasing, user-friendly form with interactive elements that enhance the user experience by making it clear which field is active and ensuring labels do not obscure the input fields. This approach often results in a cleaner, more modern interface compared to traditional static labels and input fields.
+
+Even though it looks a bit complicated, the code ensures that the label is shown inside the text field, but when you start typing, that label shifts up above the text block, so it's not in the way. Its efficient, looks nice and is a pleasurable design choice. 
 
 ```css
 .enter-name,
