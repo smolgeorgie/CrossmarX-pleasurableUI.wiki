@@ -53,3 +53,64 @@ It might seem like a small thing, but these little details add up.  Consistent c
 ![mspaint_JrkA4FN14x](https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/aeb82806-d784-49ad-9800-5b0c496b8a97)
 
 ![mspaint_OR83BIvjMr](https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/148e7805-c8ad-4ca7-81e6-9d4a398d659c)
+
+
+# Web building
+
+## HTML
+
+```html
+
+                <form action="/url" method="POST">
+
+                    <article class="enter-name">
+
+                        <input type="text">
+                        <label for="name">Naam</label>
+
+                    </article>
+
+                    <article class="enter-description">
+
+                        <input type="text">
+                        <label for="description">Beschrijving</label>
+
+                    </article>
+
+                    <button type="submit" value="Submit"> Submit </button>
+
+                </form>
+```
+
+## CSS
+
+```css
+    font-size: 23px;
+    background-color: #e6e6e6;
+    padding-inline: 0.25rem;
+    border: 2px solid transparent;
+    border-radius: var(--btn-radius);
+    pointer-events: none;
+    transition: transform 250ms, background-color 250ms, border-color 250ms;
+}
+
+.enter-name:focus-within label,
+:not(:has(placeholder-shown)) label {
+    transform: translate(3rem);
+    border-color: #030104;
+}
+
+.enter-description:focus-within label,
+:not(:has(placeholder-shown)) label {
+    transform: translate(3rem);
+    border-color: #030104;
+}
+
+.enter-name::placeholder,
+.enter-description::placeholder {
+    color: transparent;
+}
+```
+                </form>
+
+
