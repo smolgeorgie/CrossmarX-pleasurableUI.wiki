@@ -1,7 +1,7 @@
 # Lesson 1 
 
 This code you wrote for your JS Fundamentals course defines a function named sum that should add two numbers.
-In JavaScript, the concept of ==Sum== itself isn't a built-in function like Math.abs() or String.toUpperCase(). However, it represents the common operation of adding numbers together.
+In JavaScript, the concept of <mark>Sum</mark> itself isn't a built-in function like Math.abs() or String.toUpperCase(). However, it represents the common operation of adding numbers together.
 
 **Here's how you can achieve summation in JavaScript:**
 
