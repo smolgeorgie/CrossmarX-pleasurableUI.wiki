@@ -82,7 +82,7 @@ It might seem like a small thing, but these little details add up.  Consistent c
                 </form>
 ```
 
-## CSS
+## CSS animation
 
 ```css
     font-size: 23px;
