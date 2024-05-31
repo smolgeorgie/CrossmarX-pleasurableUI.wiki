@@ -184,6 +184,27 @@ Even though it looks a bit complicated, the code ensures that the label is shown
 }
 ```
 
+# Integration
+
+## Post route
+
+```js
+app.post('/gegevens-form/:stakeholder_type', function (request, response) {
+})
+```
+
+## Get route
+
+```js
+app.get('/gegevens-form/:stakeholder_type', function (request, response) {
+    var stakeholderType = request.params.stakeholder_type 
+    response.render('gegevens-form', {
+        stakeholder: stakeholdersData.data,
+        company: companiesData.data,
+    })
+})
+```
+
 # Testing 
 
 ## CSS animation
