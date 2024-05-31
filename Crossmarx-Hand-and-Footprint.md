@@ -184,6 +184,10 @@ Even though it looks a bit complicated, the code ensures that the label is shown
 }
 ```
 
+## Webpage
+
+![opera_Pmvegci8AH](https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/66189a05-c1cb-4846-84dd-ab23c77a4f49)
+
 # Integration
 
 ## Post route
