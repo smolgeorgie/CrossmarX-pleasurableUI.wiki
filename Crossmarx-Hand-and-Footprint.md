@@ -186,6 +186,8 @@ Even though it looks a bit complicated, the code ensures that the label is shown
 
 ## Webpage
 
+The focus while creating the "Add Client" function should be on both user experience and capturing essential client data. The interface must be clear and intuitive, minimizing steps and offering pre-defined fields for common information.  Additionally, the system should allow for flexibility in capturing optional details and attaching relevant files, all while offering users control over the process through clear action buttons.
+
 ![opera_Pmvegci8AH](https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/66189a05-c1cb-4846-84dd-ab23c77a4f49)
 
 # Integration
