@@ -59,7 +59,7 @@ We've been organizing our project with clear rules, roles, goals, and tasks outl
 ![mspaint_OR83BIvjMr](https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/148e7805-c8ad-4ca7-81e6-9d4a398d659c)
 
 
-# Web building
+# Web building Form
 
 ## HTML
 
@@ -190,6 +190,141 @@ The focus while creating the "Add Client" function should be on both user experi
 
 ![opera_Pmvegci8AH](https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/66189a05-c1cb-4846-84dd-ab23c77a4f49)
 
+# Web building LogIn
+
+https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/bd80424a-9973-443d-adf7-74ab76705e5d
+
+## HTML
+
+```html
+        <article class="content">
+            <h1> Welkom </h1>
+            <p>
+                Welcome to the SDG Impact Calculator! This tool will help you assess your environmental footprint and
+                your positive handprint on the world. <br> <br> By understanding both your footprint and handprint, you
+                can make informed choices to live more sustainably.
+            </p>
+            <a href="#login" class="scroll-button">
+                <div class="scroll-wrap">
+                    <?xml version="1.0" ?><svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
+                        <title />
+                        <path
+                            d="M81.8457,25.3876a6.0239,6.0239,0,0,0-8.45.7676L48,56.6257l-25.396-30.47a5.999,5.999,0,1,0-9.2114,7.6879L43.3943,69.8452a5.9969,5.9969,0,0,0,9.2114,0L82.6074,33.8431A6.0076,6.0076,0,0,0,81.8457,25.3876Z" />
+                    </svg>
+                </div>
+            </a>
+        </article>
+
+        <section class="login" id="login">
+            <h2> Login </h2>
+            <form action="post">
+                <label>
+                    <span>Company</span>
+                    <input type="text" name="company" placeholder="Enter your Password" required>
+                </label>
+
+                <label>
+                    <span>Username</span>
+                    <input type="text" name="username" placeholder="Enter your Username" required>
+                </label>
+
+                <label>
+                    <span>Password</span>
+                    <input type="password" name="password" placeholder="Enter your Password" required>
+                </label>
+
+
+                <div class="button-wrap">
+                    <button type="submit" onclick="solve()">
+                        Submit
+                    </button>
+                </div>
+            </form>
+        </section>
+```
+
+## CSS Animation
+
+```css
+.login {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 25rem;
+    width: 20rem;
+    border: 2px solid white;
+    border-radius: 5px;
+    background-color: white;
+    gap: 1rem;
+    margin: auto;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+form label {
+    position: relative;
+    display: flex;
+    align-items: center;
+
+}
+
+form input {
+    color: black;
+    background: none;
+    padding: 0.625rem;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+form span {
+    position: absolute;
+    top: 0;
+    left: 0;
+    translate: 0.624rem 0.625rem;
+    color: black;
+    background-color: white;
+    padding-inline: 0.25rem;
+    border: 2px solid transparent;
+    border-radius: 2.5px;
+    transition: translate 250ms, background-color 250ms, border-color 250ms;
+}
+
+form label:focus-within span,
+form:not(:has(:placeholder-shown)) label span {
+    translate: 0.625rem -.7rem;
+    border-color: black;
+}
+
+form ::placeholder {
+    color: transparent;
+}
+
+button {
+    text-decoration: none;
+    background-color: seagreen;
+    color: white;
+    border: none;
+    border-radius: 2.5px;
+    width: 5rem;
+    height: 2rem;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+button:focus {
+    box-shadow: inset 0 0 10px rgb(0, 61, 0);
+}
+```
+
+
+
 # Integration
 
 ## Post route
@@ -216,6 +351,18 @@ app.get('/gegevens-form/:stakeholder_type', function (request, response) {
 ## CSS animation
 
 https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/5328ff1f-e922-4e65-b8dc-74a28431ca4e
+
+https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/46bfd4f2-ac7b-4434-a6f2-0bf7743322b4
+
+## Lighthouse
+
+The score of 95, generally considered excellent, indicates the website is very fast and provides a smooth user experience. The note about estimated values suggests the tool analyzes various factors and provides an overall performance rating, but real-world performance may differ slightly.
+
+![Uploading lighthouse mobile.png…]()
+
+<img width="663" alt="desktop lighthouse" src="https://github.com/smolgeorgie/CrossmarX-pleasurableUI/assets/144005439/7e958525-7058-4900-90c3-7dfb3692c370">
+
+
 
 
 
